@@ -3,6 +3,8 @@ version: 2
 updates:
   - package-ecosystem: gomod
     directory: /
+    # Paused: the project is shut down. Remove this line to resume weekly updates.
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
     cooldown:
@@ -12,6 +14,8 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: npm
     directory: /
+    # Paused: the project is shut down. Remove this line to resume weekly updates.
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
     cooldown:
@@ -21,6 +25,8 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: github-actions
     directory: /
+    # Paused: the project is shut down. Remove this line to resume weekly updates.
+    open-pull-requests-limit: 0
     schedule:
       interval: weekly
     cooldown:
